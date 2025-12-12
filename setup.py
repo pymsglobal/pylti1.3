@@ -35,7 +35,7 @@ setup(
     long_description=long_description,
     install_requires=install_requires,
     license="MIT",
-    url="https://github.com/dmitry-viskov/pylti1.3",
+    url="https://github.com/pymsglobal/pylti1.3",
     packages=packages,
     zip_safe=False,
     include_package_data=True,
